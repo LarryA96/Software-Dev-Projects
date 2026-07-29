@@ -35,3 +35,16 @@ fetch('https://api.open-meteo.com/v1/forecast?latitude=40.73&longitude=-73.93')
   .then(data => {
     console.log(JSON.stringify(data));
   });
+
+
+
+
+//API call for finding the location based on coordinates... or finding coordinates based on location
+// https://geocoding-api.open-meteo.com/v1/search?name=N&latitude=X&longitude=Y&language=en&format=json
+
+//Get New York's coordinates
+fetch('https://geocoding-api.open-meteo.com/v1/search?name=New+York&language=en&format=json')
+  .then(response => response.json())
+  .then(data => {
+    console.log(JSON.stringify(data));
+  });
